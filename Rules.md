@@ -3,18 +3,6 @@
 
 Classic Dopewars game written in pure GO.
 
-### TODO
-
- 1. Write Bank
- 2. Write Loan Shark
-    - 10% per day interest 
- 3. Write Hospital
- 4. Write random encounters
-    - Stash
-    - Bust
-    - Craze
-    - Market Flood
-    
 ### Things in game
 
  5. Places
@@ -51,3 +39,16 @@ Classic Dopewars game written in pure GO.
 
   8. Final Score - The final score is calculated by adding your current amount of cash and your bank value. Then subtracting double the amount of your debt.
 
+
+### TODO
+
+ 1. Write Bank
+ 2. Write Loan Shark
+    - 10% per day interest 
+ 3. Write Hospital
+ 4. Write random encounters
+    - Stash
+    - Bust
+    - Craze
+    - Market Flood
+    
